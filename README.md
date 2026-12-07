@@ -105,7 +105,7 @@ Real-time computer-vision application using webcam input, landmark tracking, con
 This section is maintained by the profile updater so recently active projects stay visible without manually editing the README.
 
 <!-- LATEST-REPOS:START -->
-- [**ecommerce-intelligence**](https://github.com/mightyalok00/ecommerce-intelligence) — E-commerce analytics platform for the UCI Online Retail dataset. Explore sales and customer segments, forecast weekly demand with Random Forest and LSTM, and recommend products based on purchase history. Built with MySQL, Streamlit, and FastAPI.
+- [**ecommerce-intelligence**](https://github.com/mightyalok00/ecommerce-intelligence) — E-commerce analytics platform for the UCI Online Retail dataset. Explore sales and customer segments, forecast weekly demand with Random Forest and LSTM, and recommend products based on purchase history. Built with MySQL, Streamlit, and FastAPI. (⭐ 1)
 - [**celeba-face-intelligence-suite**](https://github.com/mightyalok00/celeba-face-intelligence-suite) — End-to-end facial attribute classification and identity verification system powered by deep learning (ViT, ResNet, XGBoost), MySQL 8.0 knowledge graph, and Model Context Protocol (MCP).
 - [**autovideo-ai**](https://github.com/mightyalok00/autovideo-ai) — 🎬 100% Free, Autonomous AI Long-Form Video Producer: Local Ollama scripts, Neural TTS voiceovers, FFmpeg Ken Burns rendering, and YouTube SEO packaging.
 - [**bank-customer-churn-prediction**](https://github.com/mightyalok00/bank-customer-churn-prediction) — End-to-end bank customer churn prediction using Gini/Entropy decision trees, Random Forest, explainability, 216 Q&A, and Streamlit. (⭐ 1)
