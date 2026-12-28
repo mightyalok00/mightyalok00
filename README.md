@@ -53,10 +53,10 @@ I ran my own business from 2018 to 2025. At The Local Strategist, I track how se
 ## Latest repositories
 
 <!-- LATEST-REPOS:START -->
-- [**MiniGPT-Nexus**](https://github.com/mightyalok00/MiniGPT-Nexus) — Local assistant using pretrained Qwen3 4B, document retrieval, OCR and SQLite, with a separate trainable decoder-only Transformer.
-- [**ecommerce-intelligence**](https://github.com/mightyalok00/ecommerce-intelligence) — E-commerce analytics platform for the UCI Online Retail dataset. Explore sales and customer segments, forecast weekly demand with Random Forest and LSTM, and recommend products based on purchase history. Built with MySQL, Streamlit, and FastAPI. (⭐ 1)
+- [**visionlab-cnn-fastapi**](https://github.com/mightyalok00/visionlab-cnn-fastapi) — End-to-end Fashion-MNIST classification using scratch CNNs, leak-free validation Macro-F1 model selection, and a production FastAPI service with an interactive web playground. (⭐ 1)
+- [**alok--ai--portfolio**](https://github.com/mightyalok00/alok--ai--portfolio) — A modern, animated personal portfolio built with FastAPI, showcasing SEO, digital marketing, data analytics, Python, and AI/ML projects, with interactive project exploration, a resume, and client contact features.
+- [**ecommerce-intelligence**](https://github.com/mightyalok00/ecommerce-intelligence) — Retail data science and machine learning platform: Python, SQL analytics (MySQL reporting), Streamlit, FastAPI, Random Forest and LSTM demand forecasting, RFM segmentation, co-purchase recommendations and RetailGPT evidence retrieval. (⭐ 1)
+- [**MiniGPT-Nexus**](https://github.com/mightyalok00/MiniGPT-Nexus) — Local assistant using pretrained Qwen3 4B, document retrieval, OCR and SQLite, with a separate trainable decoder-only Transformer. (⭐ 1)
 - [**celeba-face-intelligence-suite**](https://github.com/mightyalok00/celeba-face-intelligence-suite) — End-to-end facial attribute classification and identity verification system powered by deep learning (ViT, ResNet, XGBoost), MySQL 8.0 knowledge graph, and Model Context Protocol (MCP).
 - [**autovideo-ai**](https://github.com/mightyalok00/autovideo-ai) — 🎬 100% Free, Autonomous AI Long-Form Video Producer: Local Ollama scripts, Neural TTS voiceovers, FFmpeg Ken Burns rendering, and YouTube SEO packaging.
-- [**bank-customer-churn-prediction**](https://github.com/mightyalok00/bank-customer-churn-prediction) — End-to-end bank customer churn prediction using Gini/Entropy decision trees, Random Forest, explainability, 216 Q&A, and Streamlit. (⭐ 1)
-- [**apple-review-sentiment-lstm**](https://github.com/mightyalok00/apple-review-sentiment-lstm) — End-to-end NLP pipeline & Bidirectional LSTM classifier trained on a 65,000-review multi-country consumer dataset.
 <!-- LATEST-REPOS:END -->
