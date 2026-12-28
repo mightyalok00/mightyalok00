@@ -36,9 +36,15 @@ I compared four classifiers on 165,031 cleaned records. The Gini decision tree a
 
 ## From search analytics to machine learning
 
-At The Local Strategist, I track how search visibility translates into customer actions. Over three months, organic clicks rose from 299 to 809. That experience shapes how I evaluate models. For example, in my retail project I checked whether a neural network could beat a simple forecast before considering it for demand planning.
+I ran my own business from 2018 to 2025. At The Local Strategist, I track how search visibility translates into customer actions. Over three months, organic clicks rose from 299 to 809. That experience shapes how I evaluate models. For example, in my retail project I checked whether a neural network could beat a simple forecast before considering it for demand planning.
 
 [SQL patient flow analysis](https://github.com/mightyalok00/apollo-patient-flow-SQL-analysis) · [Movie recommendations](https://github.com/mightyalok00/movie-recommendation-system-scikit-learn)
+
+## Technical evidence
+
+- [VisionLab calibration report](https://github.com/mightyalok00/visionlab-cnn-fastapi/blob/HEAD/reports/model_reliability.md) · On 10,000 test images, the expected calibration error was 0.0196 across ten confidence bins. The largest gap in a single bin reached 0.2615.
+- [Retail deployment guide](https://github.com/mightyalok00/ecommerce-intelligence/blob/HEAD/deploy/README.md) · The hosted dashboard uses a historical snapshot. The Docker configuration supports Streamlit and FastAPI together.
+- [MiniGPT architecture](https://github.com/mightyalok00/MiniGPT-Nexus/blob/HEAD/docs/portfolio.md) · See how the assistant routes calculations, runs pretrained Qwen3 and separates the trainable decoder experiment.
 
 ## Latest repositories
 
