@@ -18,7 +18,7 @@ On the same one-week holdout, the previous-week baseline scored 29.44 units, Ran
 
 An average can hide errors on low-volume products. Before using the forecast for purchasing, I would compare performance by sales volume and measure the cost of stockouts.
 
-[Source code and setup](https://github.com/mightyalok00/ecommerce-intelligence) · [Deployment guide](https://github.com/mightyalok00/ecommerce-intelligence/blob/HEAD/deploy/README.md) · [Portfolio page](https://alok-ai-portfolio.onrender.com/static/cases/retail.html)
+[Source code and setup](https://github.com/mightyalok00/ecommerce-intelligence) · [Deployment guide](https://github.com/mightyalok00/ecommerce-intelligence/blob/HEAD/deploy/README.md) · [Portfolio page](https://alok-ai-portfolio.onrender.com/static/cases/retail.html) · [One-minute walkthrough](https://github.com/mightyalok00/alok--ai--portfolio/blob/main/app/static/cases/retail.mp4)
 
 ## VisionLab
 
@@ -28,13 +28,13 @@ I evaluated a TensorFlow/Keras CNN on 10,000 Fashion-MNIST test images and inspe
 
 ![Fashion-MNIST test confusion matrix](https://raw.githubusercontent.com/mightyalok00/alok--ai--portfolio/main/app/static/images/result2.png)
 
-I measured TensorFlow inference on a CPU after 20 warm-up iterations. Across 200 single-image runs, the median was 53.08 ms and the 95th percentile was 91.66 ms. These timings exclude network latency. Expected calibration error was 0.0196 across ten confidence bins.
+I measured TensorFlow inference on a CPU after 20 warm-up iterations. Across 200 single-image runs, the median was 53.08 ms and the 95th percentile was 91.66 ms. The separate end-to-end API benchmark measured 100 requests. Median latency was 67.84 ms and the 95th percentile was 101.97 ms. Expected calibration error was 0.0196 across ten confidence bins.
 
 **Limitations and next steps**
 
 Fashion-MNIST contains small grayscale images. I would evaluate real catalogue photos separately before using this model for product tagging.
 
-[Source code and setup](https://github.com/mightyalok00/visionlab-cnn-fastapi) · [CPU benchmark](https://github.com/mightyalok00/visionlab-cnn-fastapi/blob/HEAD/reports/benchmark_summary.json) · [Portfolio page](https://alok-ai-portfolio.onrender.com/static/cases/visionlab.html)
+[Source code and setup](https://github.com/mightyalok00/visionlab-cnn-fastapi) · [CPU benchmark](https://github.com/mightyalok00/visionlab-cnn-fastapi/blob/HEAD/reports/benchmark_summary.json) · [Portfolio page](https://alok-ai-portfolio.onrender.com/static/cases/visionlab.html) · [One-minute walkthrough](https://github.com/mightyalok00/alok--ai--portfolio/blob/main/app/static/cases/visionlab.mp4)
 
 ## MiniGPT Nexus
 
@@ -50,7 +50,7 @@ The assistant uses SQLite full-text search for indexed documents and passes up t
 
 Running locally demonstrates feasibility. To measure answer quality, I would score retrieval and citation accuracy against a fixed question set, including questions the documents cannot answer.
 
-[Source code and setup](https://github.com/mightyalok00/MiniGPT-Nexus) · [Watch the 16-second demo](https://github.com/mightyalok00/MiniGPT-Nexus/blob/main/assets/demo.mp4) · [Portfolio page](https://alok-ai-portfolio.onrender.com/static/cases/minigpt.html)
+[Source code and setup](https://github.com/mightyalok00/MiniGPT-Nexus) · [Watch the 16-second demo](https://github.com/mightyalok00/MiniGPT-Nexus/blob/main/assets/demo.mp4) · [Portfolio page](https://alok-ai-portfolio.onrender.com/static/cases/minigpt.html) · [One-minute walkthrough](https://github.com/mightyalok00/alok--ai--portfolio/blob/main/app/static/cases/minigpt.mp4)
 
 ## Bank customer churn
 
