@@ -1,6 +1,8 @@
-# Alok Agarwal | Applied machine learning
+# Alok Agarwal | AI/ML & Data Science
 
-[Résumé](https://github.com/mightyalok00/alok--ai--portfolio/blob/main/app/static/resume.pdf) · [Portfolio](https://alok-ai-portfolio.onrender.com/) · [Contact](mailto:classyalok00@gmail.com)
+Jodhpur, India · Junior Data Scientist and Machine Learning Engineer roles · Available January 2027
+
+[PDF résumé](https://github.com/mightyalok00/alok--ai--portfolio/blob/main/app/static/resume.pdf) · [Word résumé](https://github.com/mightyalok00/alok--ai--portfolio/raw/refs/heads/main/app/static/resume.docx) · [LinkedIn](https://www.linkedin.com/in/alok-agarwal-seo-ai-ml/) · [Email](mailto:classyalok00@gmail.com)
 
 ## Retail demand forecasting
 
@@ -10,25 +12,29 @@ I analysed 541,909 invoice lines from UCI Online Retail and compared an LSTM wit
 
 ![Retail demand forecast dashboard](https://raw.githubusercontent.com/mightyalok00/alok--ai--portfolio/main/app/static/images/result1.png)
 
+On the same one-week holdout, the previous-week baseline scored 29.44 units, Random Forest scored 28.95 and the LSTM scored 26.02. The hosted dashboard uses historical transactions. The Docker configuration can run Streamlit and FastAPI together.
+
 **Limitations and next steps**
 
 An average can hide errors on low-volume products. Before using the forecast for purchasing, I would compare performance by sales volume and measure the cost of stockouts.
 
-[Source code and setup](https://github.com/mightyalok00/ecommerce-intelligence)
+[Source code and setup](https://github.com/mightyalok00/ecommerce-intelligence) · [Deployment guide](https://github.com/mightyalok00/ecommerce-intelligence/blob/HEAD/deploy/README.md) · [Portfolio page](https://alok-ai-portfolio.onrender.com/static/cases/retail.html)
 
 ## VisionLab
 
 **Which mistakes does overall accuracy hide?**
 
-I evaluated a CNN on 10,000 Fashion-MNIST test images and inspected the confusion matrix. Accuracy reached 91.52%, but shirt recall was 76.7%. I packaged batch prediction in a Dockerised FastAPI service with automated tests.
+I evaluated a TensorFlow/Keras CNN on 10,000 Fashion-MNIST test images and inspected the confusion matrix. Accuracy reached 91.52%, but shirt recall was 76.7%. I packaged batch prediction in a Dockerised FastAPI service with automated tests.
 
 ![Fashion-MNIST test confusion matrix](https://raw.githubusercontent.com/mightyalok00/alok--ai--portfolio/main/app/static/images/result2.png)
+
+I measured TensorFlow inference on a CPU after 20 warm-up iterations. Across 200 single-image runs, the median was 53.08 ms and the 95th percentile was 91.66 ms. These timings exclude network latency. Expected calibration error was 0.0196 across ten confidence bins.
 
 **Limitations and next steps**
 
 Fashion-MNIST contains small grayscale images. I would evaluate real catalogue photos separately before using this model for product tagging.
 
-[Source code and setup](https://github.com/mightyalok00/visionlab-cnn-fastapi)
+[Source code and setup](https://github.com/mightyalok00/visionlab-cnn-fastapi) · [CPU benchmark](https://github.com/mightyalok00/visionlab-cnn-fastapi/blob/HEAD/reports/benchmark_summary.json) · [Portfolio page](https://alok-ai-portfolio.onrender.com/static/cases/visionlab.html)
 
 ## MiniGPT Nexus
 
@@ -38,11 +44,13 @@ I integrated pretrained Qwen3 4B with document retrieval, OCR and calculator too
 
 ![MiniGPT Nexus chat interface](https://raw.githubusercontent.com/mightyalok00/alok--ai--portfolio/main/app/static/images/result4.png)
 
+The assistant uses SQLite full-text search for indexed documents and passes up to three excerpts to Qwen. It can read a screenshot with OCR and route arithmetic to Python. If keyword matching fails, the first three excerpts may be unrelated to the question.
+
 **Limitations and next steps**
 
 Running locally demonstrates feasibility. To measure answer quality, I would score retrieval and citation accuracy against a fixed question set, including questions the documents cannot answer.
 
-[Source code and setup](https://github.com/mightyalok00/MiniGPT-Nexus)
+[Source code and setup](https://github.com/mightyalok00/MiniGPT-Nexus) · [Watch the 16-second demo](https://github.com/mightyalok00/MiniGPT-Nexus/blob/main/assets/demo.mp4) · [Portfolio page](https://alok-ai-portfolio.onrender.com/static/cases/minigpt.html)
 
 ## Bank customer churn
 
@@ -52,9 +60,25 @@ I compared four classifiers on 165,031 cleaned records. The Gini decision tree a
 
 ![Bank churn ROC curve](https://raw.githubusercontent.com/mightyalok00/alok--ai--portfolio/main/app/static/images/result3.png)
 
+The Gini tree and tuned Random Forest tied on ROC-AUC to four decimal places. At the evaluated thresholds, the tree achieved 0.6218 F1 versus 0.6175 for the forest. Performance depends on the threshold and the cost of contacting customers.
+
 **Limitations and next steps**
 
 A retention team has a limited contact budget. I would compare precision at the top of the ranked list before selecting a contact threshold.
 
-[Source code and setup](https://github.com/mightyalok00/bank-customer-churn-prediction)
+[Source code and setup](https://github.com/mightyalok00/bank-customer-churn-prediction) · [Model comparison](https://github.com/mightyalok00/bank-customer-churn-prediction#readme) · [Portfolio page](https://alok-ai-portfolio.onrender.com/static/cases/churn.html)
+
+## Sentinel AIOps
+
+**How quickly can an engineer narrow down the source of a fault?**
+
+I evaluated an LSTM-based root cause ranking workflow against known injection targets. The benchmark measures how often the affected component appears on the initial shortlist.
+
+Across 30 injected faults, Sentinel ranked the target first in 66.7% of cases and in the first three in 80%. Mean reciprocal rank was 0.722. These scores measure whether the true target appeared near the top of a ranked list.
+
+**Limitations and next steps**
+
+Thirty controlled cases cannot establish performance across live incidents. I would test new fault types and compare alert volumes over time.
+
+[Source code and setup](https://github.com/mightyalok00/sentinel-aiops) · [Benchmark data](https://github.com/mightyalok00/sentinel-aiops/blob/HEAD/artifacts/rca_benchmark_results.json) · [Portfolio page](https://alok-ai-portfolio.onrender.com/static/cases/sentinel.html)
 

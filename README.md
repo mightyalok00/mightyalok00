@@ -4,9 +4,9 @@ I build forecasting, computer vision and generative AI applications with Python,
 
 **Jodhpur, India · Junior Data Scientist / Machine Learning Engineer · Available January 2027**
 
-[Portfolio](https://alok-ai-portfolio.onrender.com/) · [Résumé](https://github.com/mightyalok00/alok--ai--portfolio/blob/main/app/static/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/alok-agarwal-seo-ai-ml/)
+[Portfolio](https://alok-ai-portfolio.onrender.com/) · [PDF résumé](https://github.com/mightyalok00/alok--ai--portfolio/blob/main/app/static/resume.pdf) · [Word résumé](https://github.com/mightyalok00/alok--ai--portfolio/raw/refs/heads/main/app/static/resume.docx) · [LinkedIn](https://www.linkedin.com/in/alok-agarwal-seo-ai-ml/)
 
-[Project case studies](docs/case-studies.md) · [Email me](mailto:classyalok00@gmail.com)
+[Five project case studies](docs/case-studies.md) · [Email me](mailto:classyalok00@gmail.com)
 
 ## Selected projects
 
@@ -20,13 +20,13 @@ On 30,171 held-out product weeks, my LSTM reduced one-week forecast MAE by 11.62
 
 My CNN classified 91.52% of 10,000 Fashion-MNIST test images correctly. Shirt recall was only 76.7%, showing where the model still struggles.
 
-**PyTorch · CNN · FastAPI · Docker**
+**TensorFlow · Keras · CNN · FastAPI · Docker**
 
 ### [MiniGPT Nexus](https://github.com/mightyalok00/MiniGPT-Nexus)
 
 I integrated pretrained Qwen3 4B into a local retrieval-augmented generation (RAG) application for a 6 GB GPU.
 
-**Generative AI · RAG · PyTorch · FastAPI**
+**Generative AI · RAG · PyTorch · SQLite**
 
 ### [Bank customer churn](https://github.com/mightyalok00/bank-customer-churn-prediction)
 
@@ -41,6 +41,10 @@ I ran my own business from 2018 to 2025. At The Local Strategist, I track how se
 [SQL patient flow analysis](https://github.com/mightyalok00/apollo-patient-flow-SQL-analysis) · [Movie recommendations](https://github.com/mightyalok00/movie-recommendation-system-scikit-learn)
 
 ## Technical evidence
+
+- [VisionLab inference benchmark](https://github.com/mightyalok00/visionlab-cnn-fastapi/blob/HEAD/reports/benchmark_summary.json) · Median single-image CPU inference took 53.08 ms over 200 runs.
+- [MiniGPT demonstration](https://github.com/mightyalok00/MiniGPT-Nexus/blob/main/assets/demo.mp4) · Watch the 16-second walkthrough.
+- [Sentinel AIOps benchmark](https://github.com/mightyalok00/sentinel-aiops/blob/HEAD/artifacts/rca_benchmark_results.json) · The injected fault target ranked in the first three in 80% of 30 test cases.
 
 - [VisionLab calibration report](https://github.com/mightyalok00/visionlab-cnn-fastapi/blob/HEAD/reports/model_reliability.md) · On 10,000 test images, the expected calibration error was 0.0196 across ten confidence bins. The largest gap in a single bin reached 0.2615.
 - [Retail deployment guide](https://github.com/mightyalok00/ecommerce-intelligence/blob/HEAD/deploy/README.md) · The hosted dashboard uses a historical snapshot. The Docker configuration supports Streamlit and FastAPI together.
