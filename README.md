@@ -1,108 +1,44 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=Alok%20Agarwal&fontAlign=50&fontAlignY=38&desc=SEO%20%2B%20Digital%20Marketing%20%7C%20Data%20Analytics%20%7C%20Python%20%7C%20SQL%20%7C%20Machine%20Learning&descAlign=50&descAlignY=58" width="100%" alt="Alok Agarwal — SEO, Digital Marketing, Data Analytics and Machine Learning" />
-</p>
+# Alok Agarwal | AI/ML & Data Science
 
-<p align="center">
-  <a href="https://github.com/mightyalok00?tab=repositories"><strong>Projects</strong></a> •
-  <a href="docs/project-index.md"><strong>Portfolio Index</strong></a> •
-  <a href="docs/skills-evidence.md"><strong>Skills Evidence</strong></a> •
-  <a href="https://www.linkedin.com/in/alok-agarwal-seo-digital-marketing/"><strong>LinkedIn</strong></a>
-</p>
+I build forecasting, computer vision and generative AI applications with Python, SQL and PyTorch. My background is in digital marketing and SEO.
 
-## 👋 About me
+**Jodhpur, India · Junior Data Scientist / Machine Learning Engineer · Available January 2027**
 
-I am an **SEO Strategist and Digital Marketer building deeper expertise in Data Analytics, Data Science, and AI/ML**.
+[Portfolio](https://alok-ai-portfolio.onrender.com/) · [Résumé](https://github.com/mightyalok00/alok--ai--portfolio/blob/main/app/static/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/alok-agarwal-seo-ai-ml/)
 
-My portfolio connects real business thinking with hands-on work in **Python, SQL, machine learning, EDA, data visualization, model evaluation, and Streamlit deployment**. I focus on projects that are documented clearly, reproducible, and useful to recruiters, analysts, marketers, and technical reviewers.
+## Selected projects
 
-**Open to:** SEO • Technical SEO • Local SEO • Marketing Analytics • Data Analyst • Junior Data Scientist • SEO/Data Analytics roles
+### [Retail demand forecasting](https://github.com/mightyalok00/ecommerce-intelligence)
 
-**Core stack:** Python • SQL/MySQL • Pandas • NumPy • scikit-learn • Matplotlib • Seaborn • Jupyter • Streamlit • Git/GitHub • SEO Analytics
+On 30,171 held-out product weeks, my LSTM reduced one-week forecast MAE by 11.62% versus repeating the previous week’s sales (29.44 to 26.02).
 
----
+**Python · SQL · LSTM · Streamlit**
 
-## 🚀 Featured projects
+### [VisionLab](https://github.com/mightyalok00/visionlab-cnn-fastapi)
 
-### 🏦 Bank Customer Churn Prediction
-[**Repository**](https://github.com/mightyalok00/bank-customer-churn-prediction) • [**Live App**](https://alok-bank-churn-predictor.streamlit.app/)
+My CNN classified 91.52% of 10,000 Fashion-MNIST test images correctly. Shirt recall was only 76.7%, showing where the model still struggles.
 
-End-to-end classification project covering robust data handling, Decision Trees with Gini/Entropy, Random Forest comparison, cross-validation, threshold analysis, explainability, automated tests, GitHub Actions, and Streamlit deployment.
+**PyTorch · CNN · FastAPI · Docker**
 
-**Portfolio evidence:** 165,031 cleaned customers • 4 models compared • 0.8036 test accuracy • 0.6218 F1 • 0.8695 ROC-AUC • five-fold ROC-AUC 0.8719
+### [MiniGPT Nexus](https://github.com/mightyalok00/MiniGPT-Nexus)
 
-**Tech:** Python • Pandas • scikit-learn • Decision Trees • Random Forest • Streamlit • GitHub Actions
+I integrated pretrained Qwen3 4B into a local retrieval-augmented generation (RAG) application for a 6 GB GPU.
 
-### 🚕 Uber Fare Prediction
-[**Repository**](https://github.com/mightyalok00/Uber-Fare-Prediction-Model) • [**Live App**](https://uber-fare-prediction-model.streamlit.app/)
+**Generative AI · RAG · PyTorch · FastAPI**
 
-Regression project built from a 50,000-trip educational dataset with data validation, feature engineering, leakage-aware preprocessing, model comparison, persisted pipeline verification, and deployment.
+### [Bank customer churn](https://github.com/mightyalok00/bank-customer-churn-prediction)
 
-**Portfolio evidence:** 42,538 completed trips • Linear Regression, Random Forest and Gradient Boosting compared • reported Linear Regression test MAE 2.474 • RMSE 3.093 • R² 0.754
+I compared four classifiers on 165,031 cleaned records. The Gini decision tree achieved 0.8695 ROC-AUC and 0.6218 F1.
 
-**Tech:** Python • Pandas • NumPy • scikit-learn • Feature Engineering • Regression • Streamlit
+**Python · scikit-learn · Classification**
 
-### 🩺 Medical Insurance Charges Regression
-[**Repository**](https://github.com/mightyalok00/medical-insurance-charges-regression) • [**Live App**](https://medical-insurance-charges-regression.streamlit.app/)
+## From search analytics to machine learning
 
-Regression project comparing Linear, Polynomial, and Decision Tree Regression with preprocessing, validation, model interpretation, saved artifacts, reporting, and Streamlit deployment.
+At The Local Strategist, I track how search visibility translates into customer actions. Over three months, organic clicks rose from 299 to 809. That experience shapes how I evaluate models. For example, in my retail project I checked whether a neural network could beat a simple forecast before recommending it.
 
-**Portfolio evidence:** 1,337 cleaned records • 3 models compared • reported holdout R² 0.8972 • RMSE 4,345.88
+[SQL patient flow analysis](https://github.com/mightyalok00/apollo-patient-flow-SQL-analysis) · [Movie recommendations](https://github.com/mightyalok00/movie-recommendation-system-scikit-learn)
 
-**Tech:** Python • Pandas • scikit-learn • Regression • Model Evaluation • Streamlit
-
-### 🏠 House Price Prediction
-[**Repository**](https://github.com/mightyalok00/house-prices-simple-polynomial-regression) • [**Live App**](https://house-prices-simple-polynomial-regression.streamlit.app/)
-
-Focused regression project demonstrating preprocessing, repeated cross-validation, polynomial-degree comparison, residual analysis, model selection, testing, GitHub Actions, and interactive deployment.
-
-**Portfolio evidence:** 25 matched repeated-CV splits • Degree 1 selected for stronger generalization • CV RMSE 25,773.41 • R² 0.8930
-
-**Tech:** Python • Pandas • scikit-learn • Polynomial Regression • Testing • GitHub Actions • Streamlit
-
-### 🏥 Apollo Patient Flow SQL Analysis
-[**Repository**](https://github.com/mightyalok00/apollo-patient-flow-SQL-analysis)
-
-Hospital-operations analysis covering admissions, waiting time, length of stay, readmissions, doctor workload, department performance, bed utilization, bottlenecks, and query optimization.
-
-**Portfolio evidence:** 2,500 admissions • 7,300 bed-occupancy records • 4 hospitals • 15 analytical questions
-
-**Tech:** MySQL • SQL • CTEs • Window Functions • Joins • Indexes • EXPLAIN
-
-### 📺 OTT Viewer Engagement EDA
-[**Repository**](https://github.com/mightyalok00/ott-viewer-engagement-eda)
-
-Business-focused EDA covering viewer engagement, drop-off, retention risk, watch behavior, pauses, rewinds, intro skipping, and cognitive-load patterns.
-
-**Portfolio evidence:** 33,171 records • 14-stage EDA workflow • documented limitations and synthetic-data disclaimer
-
-**Tech:** Python • Pandas • NumPy • Matplotlib • Seaborn • EDA
-
-### 🎵 Spotify Listener Statistics EDA
-[**Repository**](https://github.com/mightyalok00/spotify-listener-statistics-eda)
-
-Structured exploratory analysis of streaming trends, listener engagement, artists, genres, countries, skip rates, and platform behavior.
-
-**Tech:** Python • Pandas • NumPy • Matplotlib • Seaborn • Data Visualization
-
----
-
-## 🧰 Additional Python projects
-
-### 🏧 ATM Management System
-[**Repository**](https://github.com/mightyalok00/atm-management-system-python)
-
-Console-based application demonstrating OOP, JSON persistence, input validation, custom exceptions, transaction history, rollback behavior, and automated unit tests.
-
-### 🖐️ AI Hand Gesture Recognition
-[**Repository**](https://github.com/mightyalok00/ai-hand-gesture-recognition)
-
-Real-time computer-vision application using webcam input, landmark tracking, confidence controls, temporal smoothing, FPS monitoring, and gesture history.
-
----
-
-## 📌 Latest repositories
-
-This section is maintained by the profile updater so recently active projects stay visible without manually editing the README.
+## Latest repositories
 
 <!-- LATEST-REPOS:START -->
 - [**MiniGPT-Nexus**](https://github.com/mightyalok00/MiniGPT-Nexus) — A locally hosted, fine-tuned AI assistant featuring a custom Transformer, multilingual conversations, persistent memory, real-time web search, computer vision and voice interaction.
@@ -112,58 +48,3 @@ This section is maintained by the profile updater so recently active projects st
 - [**bank-customer-churn-prediction**](https://github.com/mightyalok00/bank-customer-churn-prediction) — End-to-end bank customer churn prediction using Gini/Entropy decision trees, Random Forest, explainability, 216 Q&A, and Streamlit. (⭐ 1)
 - [**apple-review-sentiment-lstm**](https://github.com/mightyalok00/apple-review-sentiment-lstm) — End-to-end NLP pipeline & Bidirectional LSTM classifier trained on a 65,000-review multi-country consumer dataset.
 <!-- LATEST-REPOS:END -->
-
----
-
-## 💼 What this portfolio demonstrates
-
-- **SEO & marketing analytics:** technical SEO, search-performance analysis, reporting, experimentation, and business-focused recommendations.
-- **Data analysis:** cleaning, EDA, visualization, KPI interpretation, and communicating findings.
-- **SQL:** joins, CTEs, window functions, aggregation, indexing, views, and query analysis.
-- **Machine learning:** regression, classification, feature engineering, leakage awareness, cross-validation, model comparison, and evaluation.
-- **Deployment:** interactive Streamlit applications and persisted model pipelines.
-- **Python engineering:** modular code, OOP, validation, exception handling, persistence, testing, and automation.
-
-## 🛠 Technical toolkit
-
-**Data & ML:** Python • Pandas • NumPy • scikit-learn • Matplotlib • Seaborn • Jupyter Notebook  
-**Databases:** SQL • MySQL  
-**Deployment & Engineering:** Streamlit • Git • GitHub • GitHub Actions  
-**Marketing:** SEO Analytics • Technical SEO • Local SEO • Search Console • GA4 • Ahrefs • Semrush
-
-## 📚 Currently learning
-
-Advanced machine learning • NLP • Deep learning • Generative AI • RAG • production-oriented AI/ML workflows
-
-These are learning areas, not presented as proven professional competencies.
-
----
-
-## 📊 GitHub snapshot
-
-<p align="center">
-  <img src="assets/code-language-distribution.svg" width="800" alt="Code language distribution across active public repositories" />
-</p>
-
-<p align="center">
-  <img src="assets/repository-code-volume.svg" width="800" alt="Repository code volume across active public repositories" />
-</p>
-
-<p align="center">
-  <img src="assets/repository-update-timeline.svg" width="800" alt="Recent repository update timeline" />
-</p>
-
-## 🐍 Contribution activity
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mightyalok00/mightyalok00/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mightyalok00/mightyalok00/output/github-contribution-grid-snake.svg" />
-    <img src="https://raw.githubusercontent.com/mightyalok00/mightyalok00/output/github-contribution-grid-snake.svg" alt="GitHub contribution activity" />
-  </picture>
-</p>
-
-<p align="center">
-  <strong>Alok Agarwal</strong><br/>
-  SEO + Digital Marketing • Data Analytics • Python • SQL • Machine Learning
-</p>
