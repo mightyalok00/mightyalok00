@@ -8,6 +8,14 @@ I build forecasting, computer vision and generative AI applications with Python,
 
 [Five project case studies](docs/case-studies.md) · [Email me](mailto:classyalok00@gmail.com)
 
+## Where to start
+
+| Role | Work sample | What I tested |
+| --- | --- | --- |
+| Data science | [Retail forecasts](https://github.com/mightyalok00/ecommerce-intelligence) | Did an LSTM beat repeating last week’s sales? |
+| ML engineering | [VisionLab API](https://github.com/mightyalok00/visionlab-cnn-fastapi/blob/HEAD/reports/benchmark_summary.json) | Across 100 requests, median latency was 67.84 ms and p95 was 101.97 ms. |
+| Generative AI | [Retrieval test](docs/retrieval_check.py) | SQLite found the right passage in the top three for all eight direct queries but missed all four paraphrases in a synthetic test. |
+
 ## Selected projects
 
 ### [Retail demand forecasting](https://github.com/mightyalok00/ecommerce-intelligence)
@@ -38,7 +46,7 @@ I compared four classifiers on 165,031 cleaned records. The Gini decision tree a
 
 I ran my own business from 2018 to 2025. At The Local Strategist, I track how search visibility translates into customer actions. Over three months, organic clicks rose from 299 to 809. That experience shapes how I evaluate models. For example, in my retail project I checked whether a neural network could beat a simple forecast before considering it for demand planning.
 
-[SQL patient flow analysis](https://github.com/mightyalok00/apollo-patient-flow-SQL-analysis) · [Movie recommendations](https://github.com/mightyalok00/movie-recommendation-system-scikit-learn)
+[Sales dashboard](https://github.com/mightyalok00/mega-market-sales-dashboard) · [FastAPI portfolio source](https://github.com/mightyalok00/alok--ai--portfolio) · [SQL patient flow analysis](https://github.com/mightyalok00/apollo-patient-flow-SQL-analysis) · [Movie recommendations](https://github.com/mightyalok00/movie-recommendation-system-scikit-learn)
 
 ## Technical evidence
 
