@@ -4,7 +4,7 @@ I build forecasting, computer vision and generative AI applications with Python,
 
 **Jodhpur, India · Junior Data Scientist / Machine Learning Engineer · Available January 2027**
 
-[Portfolio](https://alok-ai-portfolio.onrender.com/) · [PDF résumé](https://github.com/mightyalok00/alok--ai--portfolio/blob/main/app/static/resume.pdf) · [Word résumé](https://github.com/mightyalok00/alok--ai--portfolio/raw/refs/heads/main/app/static/resume.docx) · [LinkedIn](https://www.linkedin.com/in/alok-agarwal-seo-ai-ml/)
+[Portfolio](https://alok-ai-portfolio.onrender.com/) · [PDF résumé](https://github.com/mightyalok00/alok--ai--portfolio/blob/main/app/static/resume.pdf?v=recruiter8) · [Word résumé](https://github.com/mightyalok00/alok--ai--portfolio/raw/refs/heads/main/app/static/resume.docx?v=recruiter8) · [LinkedIn](https://www.linkedin.com/in/alok-agarwal-seo-ai-ml/)
 
 [Five project case studies](docs/case-studies.md) · [Email me](mailto:classyalok00@gmail.com)
 

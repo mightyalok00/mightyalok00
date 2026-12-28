@@ -2,7 +2,7 @@
 
 Jodhpur, India · Junior Data Scientist and Machine Learning Engineer roles · Available January 2027
 
-[PDF résumé](https://github.com/mightyalok00/alok--ai--portfolio/blob/main/app/static/resume.pdf) · [Word résumé](https://github.com/mightyalok00/alok--ai--portfolio/raw/refs/heads/main/app/static/resume.docx) · [LinkedIn](https://www.linkedin.com/in/alok-agarwal-seo-ai-ml/) · [Email](mailto:classyalok00@gmail.com)
+[PDF résumé](https://github.com/mightyalok00/alok--ai--portfolio/blob/main/app/static/resume.pdf?v=recruiter8) · [Word résumé](https://github.com/mightyalok00/alok--ai--portfolio/raw/refs/heads/main/app/static/resume.docx?v=recruiter8) · [LinkedIn](https://www.linkedin.com/in/alok-agarwal-seo-ai-ml/) · [Email](mailto:classyalok00@gmail.com)
 
 ## Retail demand forecasting
 
