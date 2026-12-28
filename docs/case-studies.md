@@ -44,11 +44,13 @@ I integrated pretrained Qwen3 4B with document retrieval, OCR and calculator too
 
 ![MiniGPT Nexus chat interface](https://raw.githubusercontent.com/mightyalok00/alok--ai--portfolio/main/app/static/images/result4.png)
 
-The assistant uses SQLite full-text search for indexed documents and passes up to three excerpts to Qwen. It can read a screenshot with OCR and route arithmetic to Python. If keyword matching fails, the first three excerpts may be unrelated to the question.
+The assistant uses SQLite full-text search for indexed documents and passes up to three excerpts to Qwen. It can read a screenshot with OCR and route arithmetic to Python. A synthetic check of the retrieval function found the expected passage first for eight direct questions and missed four paraphrases (Hit@1 and Hit@3 both 8/12). Three of four questions with no answer in the document still returned unrelated passages. This measures passage selection only, not model answer quality.
 
 **Limitations and next steps**
 
-Running locally demonstrates feasibility. To measure answer quality, I would score retrieval and citation accuracy against a fixed question set, including questions the documents cannot answer.
+Running locally demonstrates feasibility. The small test uses eight fictional facts with controlled spacing. I would next compare retrieval methods on real documents and score citation accuracy separately.
+
+[Reproducible test](retrieval_check.py) on [MiniGPT revision 642d40d](https://github.com/mightyalok00/MiniGPT-Nexus/blob/642d40d5433293d1cc40177944a0d9f1e7bd42d3/nexus/assistant/library.py). Run `python retrieval_check.py /path/to/MiniGPT-Nexus` with SQLite FTS5. The fixture uses eight isolated fictional facts, eight direct questions, four paraphrases and four unanswered questions.
 
 [Source code and setup](https://github.com/mightyalok00/MiniGPT-Nexus) · [Watch the 16-second demo](https://github.com/mightyalok00/MiniGPT-Nexus/blob/main/assets/demo.mp4) · [Portfolio page](https://alok-ai-portfolio.onrender.com/static/cases/minigpt.html) · [One-minute walkthrough](https://github.com/mightyalok00/alok--ai--portfolio/blob/main/app/static/cases/minigpt.mp4)
 
