@@ -16,6 +16,10 @@ I build forecasting, computer vision and generative AI applications with Python,
 | ML engineering | [VisionLab API](https://github.com/mightyalok00/visionlab-cnn-fastapi/blob/HEAD/reports/benchmark_summary.json) | Across 100 requests, median latency was 67.84 ms and p95 was 101.97 ms. |
 | Generative AI | [Retrieval test](docs/retrieval_check.py) | SQLite found the right passage in the top three for all eight direct queries but missed all four paraphrases in a synthetic test. |
 
+### Explore the test results
+
+[Compare forecast errors](https://alok-ai-portfolio.onrender.com/static/cases/retail.html#explore) · [Compare CPU batch sizes](https://alok-ai-portfolio.onrender.com/static/cases/visionlab.html#explore) · [Replay 16 retrieval queries](https://alok-ai-portfolio.onrender.com/static/cases/minigpt.html#explore) · [Inspect fault rankings](https://alok-ai-portfolio.onrender.com/static/cases/sentinel.html#explore)
+
 ## Selected projects
 
 ### [Retail demand forecasting](https://github.com/mightyalok00/ecommerce-intelligence)
@@ -41,6 +45,14 @@ I integrated pretrained Qwen3 4B into a local retrieval-augmented generation (RA
 I compared four classifiers on 165,031 cleaned records. The Gini decision tree achieved 0.8695 ROC-AUC and 0.6218 F1.
 
 **Python · scikit-learn · Classification**
+
+### [Sentinel AIOps](https://github.com/mightyalok00/sentinel-aiops)
+
+The affected target ranked in the top three for 24 of 30 injected faults. Splitting the benchmark by fault type revealed that the model missed all five delay cases. I would investigate latency signals before using these rankings for incident triage.
+
+### [Hospital operations in SQL](https://github.com/mightyalok00/apollo-patient-flow-SQL-analysis)
+
+I used CTEs, joins and window functions to examine admissions, wait times and readmissions. No department exceeded 90% occupancy in the dataset, so the analysis did not support an across-the-board capacity warning.
 
 ## From search analytics to machine learning
 
