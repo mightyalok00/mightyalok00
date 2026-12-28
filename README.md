@@ -6,6 +6,8 @@ I build forecasting, computer vision and generative AI applications with Python,
 
 [Portfolio](https://alok-ai-portfolio.onrender.com/) · [Résumé](https://github.com/mightyalok00/alok--ai--portfolio/blob/main/app/static/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/alok-agarwal-seo-ai-ml/)
 
+[Project case studies](docs/case-studies.md) · [Email me](mailto:classyalok00@gmail.com)
+
 ## Selected projects
 
 ### [Retail demand forecasting](https://github.com/mightyalok00/ecommerce-intelligence)
@@ -34,14 +36,14 @@ I compared four classifiers on 165,031 cleaned records. The Gini decision tree a
 
 ## From search analytics to machine learning
 
-At The Local Strategist, I track how search visibility translates into customer actions. Over three months, organic clicks rose from 299 to 809. That experience shapes how I evaluate models. For example, in my retail project I checked whether a neural network could beat a simple forecast before recommending it.
+At The Local Strategist, I track how search visibility translates into customer actions. Over three months, organic clicks rose from 299 to 809. That experience shapes how I evaluate models. For example, in my retail project I checked whether a neural network could beat a simple forecast before considering it for demand planning.
 
 [SQL patient flow analysis](https://github.com/mightyalok00/apollo-patient-flow-SQL-analysis) · [Movie recommendations](https://github.com/mightyalok00/movie-recommendation-system-scikit-learn)
 
 ## Latest repositories
 
 <!-- LATEST-REPOS:START -->
-- [**MiniGPT-Nexus**](https://github.com/mightyalok00/MiniGPT-Nexus) — A locally hosted, fine-tuned AI assistant featuring a custom Transformer, multilingual conversations, persistent memory, real-time web search, computer vision and voice interaction.
+- [**MiniGPT-Nexus**](https://github.com/mightyalok00/MiniGPT-Nexus) — Local assistant using pretrained Qwen3 4B, document retrieval, OCR and SQLite, with a separate trainable decoder-only Transformer.
 - [**ecommerce-intelligence**](https://github.com/mightyalok00/ecommerce-intelligence) — E-commerce analytics platform for the UCI Online Retail dataset. Explore sales and customer segments, forecast weekly demand with Random Forest and LSTM, and recommend products based on purchase history. Built with MySQL, Streamlit, and FastAPI. (⭐ 1)
 - [**celeba-face-intelligence-suite**](https://github.com/mightyalok00/celeba-face-intelligence-suite) — End-to-end facial attribute classification and identity verification system powered by deep learning (ViT, ResNet, XGBoost), MySQL 8.0 knowledge graph, and Model Context Protocol (MCP).
 - [**autovideo-ai**](https://github.com/mightyalok00/autovideo-ai) — 🎬 100% Free, Autonomous AI Long-Form Video Producer: Local Ollama scripts, Neural TTS voiceovers, FFmpeg Ken Burns rendering, and YouTube SEO packaging.

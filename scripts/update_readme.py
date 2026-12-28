@@ -89,6 +89,8 @@ def render_latest_repositories(repositories):
     lines = []
     for repo in selected:
         description = clean(repo.get("description")) or "Explore this repository on GitHub."
+        if repo["name"].lower() == "minigpt-nexus":
+            description = "Local assistant using pretrained Qwen3 4B, document retrieval, OCR and SQLite, with a separate trainable decoder-only Transformer."
         star_suffix = f" (⭐ {repo['stargazers_count']})" if repo.get("stargazers_count") else ""
         lines.append(f"- [**{repo['name']}**]({repo['html_url']}) — {description}{star_suffix}")
     return "\n".join(lines)
