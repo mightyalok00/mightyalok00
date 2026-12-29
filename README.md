@@ -4,9 +4,23 @@ I build forecasting, computer vision and generative AI applications with Python,
 
 **Jodhpur, India · Junior Data Scientist / Machine Learning Engineer · Available January 2027**
 
-[Portfolio](https://alok-ai-portfolio.onrender.com/) · [PDF résumé](https://github.com/mightyalok00/alok--ai--portfolio/blob/main/app/static/resume.pdf?v=recruiter8) · [Word résumé](https://github.com/mightyalok00/alok--ai--portfolio/raw/refs/heads/main/app/static/resume.docx?v=recruiter8) · [LinkedIn](https://www.linkedin.com/in/alok-agarwal-seo-ai-ml/)
+## Recruiter quick links
+
+<a href="https://alok-ai-portfolio.onrender.com/"><img src="https://img.shields.io/badge/Portfolio-live-0f766e?style=for-the-badge" alt="Open portfolio"></a>
+<a href="https://github.com/mightyalok00/alok--ai--portfolio/blob/main/app/static/resume.pdf?v=recruiter8"><img src="https://img.shields.io/badge/PDF%20resume-download-b91c1c?style=for-the-badge" alt="Download PDF resume"></a>
+<a href="https://github.com/mightyalok00/alok--ai--portfolio/raw/refs/heads/main/app/static/resume.docx?v=recruiter8"><img src="https://img.shields.io/badge/Word%20resume-download-1d4ed8?style=for-the-badge" alt="Download Word resume"></a>
+<a href="mailto:classyalok00@gmail.com"><img src="https://img.shields.io/badge/Email-classyalok00%40gmail.com-ea580c?style=for-the-badge" alt="Email Alok Agarwal"></a>
+<a href="https://www.linkedin.com/in/alok-agarwal-seo-ai-ml/"><img src="https://img.shields.io/badge/LinkedIn-profile-0a66c2?style=for-the-badge" alt="Open LinkedIn profile"></a>
 
 [Five project case studies](docs/case-studies.md) · [Email me](mailto:classyalok00@gmail.com)
+
+### Five live project buttons
+
+<a href="https://mightyalok00.github.io/alok--ai--portfolio/retail.html"><img src="https://img.shields.io/badge/Live%20demo-Retail%20forecasting-16a34a?style=for-the-badge" alt="Open retail forecasting demo"></a>
+<a href="https://mightyalok00.github.io/alok--ai--portfolio/churn.html"><img src="https://img.shields.io/badge/Live%20demo-Bank%20churn-16a34a?style=for-the-badge" alt="Open bank churn demo"></a>
+<a href="https://alok-ai-portfolio.onrender.com/static/cases/visionlab.html#explore"><img src="https://img.shields.io/badge/Explore-VisionLab%20CNN-7c3aed?style=for-the-badge" alt="Explore VisionLab CNN project"></a>
+<a href="https://alok-ai-portfolio.onrender.com/static/cases/minigpt.html#explore"><img src="https://img.shields.io/badge/Explore-MiniGPT%20RAG-7c3aed?style=for-the-badge" alt="Explore MiniGPT RAG project"></a>
+<a href="https://alok-ai-portfolio.onrender.com/static/cases/sentinel.html#explore"><img src="https://img.shields.io/badge/Explore-Sentinel%20AIOps-7c3aed?style=for-the-badge" alt="Explore Sentinel AIOps project"></a>
 
 ## Interactive demos
 
