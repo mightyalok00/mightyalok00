@@ -8,6 +8,13 @@ I build forecasting, computer vision and generative AI applications with Python,
 
 [Five project case studies](docs/case-studies.md) · [Email me](mailto:classyalok00@gmail.com)
 
+## Interactive demos
+
+Run either demo in your browser without a login. The full Streamlit dashboards may take a moment to wake up.
+
+- [**Retail forecasting demo**](https://mightyalok00.github.io/alok--ai--portfolio/retail.html) · [Full Streamlit dashboard](https://eecommerce-intelligence.streamlit.app/) — Compare three forecasting methods across 30,171 held-out product weeks.
+- [**Bank churn demo**](https://mightyalok00.github.io/alok--ai--portfolio/churn.html) · [Full Streamlit dashboard](https://alok-bank-churn-predictor.streamlit.app/) — Change a fictional customer profile and score it with the trained decision tree.
+
 ## Where to start
 
 | Role | Work sample | What I tested |
