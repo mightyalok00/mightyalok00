@@ -88,6 +88,7 @@ I ran my own business from 2018 to 2025. At The Local Strategist, I track how se
 - [Sentinel AIOps benchmark](https://github.com/mightyalok00/sentinel-aiops/blob/HEAD/artifacts/rca_benchmark_results.json) · The injected fault target ranked in the first three in 80% of 30 test cases.
 
 - [VisionLab calibration report](https://github.com/mightyalok00/visionlab-cnn-fastapi/blob/HEAD/reports/model_reliability.md) · On 10,000 test images, the expected calibration error was 0.0196 across ten confidence bins. The largest gap in a single bin reached 0.2615.
+- [Retail MLflow cloud run](https://github.com/mightyalok00/ecommerce-intelligence/actions/runs/52707468267) · I deployed a forecast monitoring job on GitHub Actions that tracks three methods and flags weekly regressions. Across 30,171 historical product-weeks, the LSTM beat the last-week baseline in all eight weeks (26.02 vs 29.44 units MAE).
 - [Retail deployment guide](https://github.com/mightyalok00/ecommerce-intelligence/blob/HEAD/deploy/README.md) · The hosted dashboard uses a historical snapshot. The Docker configuration supports Streamlit and FastAPI together.
 - [MiniGPT architecture](https://github.com/mightyalok00/MiniGPT-Nexus/blob/HEAD/docs/portfolio.md) · See how the assistant routes calculations, runs pretrained Qwen3 and separates the trainable decoder experiment.
 
