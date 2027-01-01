@@ -26,9 +26,9 @@ I added a check for sustained changes in service latency. In a replay of 125 inj
 
 ### [MiniGPT Nexus](https://github.com/mightyalok00/MiniGPT-Nexus)
 
-I ran Qwen3 4B locally on a 6 GB GPU and built a SQLite search tool for document questions. On a separate fictional library test, search ranked the right passage first for **16 of 16** answerable questions. Five of eight unsupported questions still returned text. A passage on overdue fines, for example, did not say whether the library accepts cards.
+I ran Qwen3 4B on a 6 GB GPU and built document search with SQLite FTS5. On a sample of SQuAD 2.0, the annotated passage ranked in the **top three for 323 of 346** answerable questions. Search returned no text for only 6 of 175 unsupported questions, so a match alone is weak evidence that an answer exists.
 
-[Run the diagnostic](https://github.com/mightyalok00/MiniGPT-Nexus/blob/main/scripts/library_diagnostic.py) · [Watch the walkthrough](https://github.com/mightyalok00/MiniGPT-Nexus/blob/main/assets/demo.mp4)
+[Reproduce the evaluation](https://github.com/mightyalok00/MiniGPT-Nexus/blob/main/scripts/squad_check.py) · [Watch the walkthrough](https://github.com/mightyalok00/MiniGPT-Nexus/blob/main/assets/demo.mp4)
 
 ### [VisionLab](https://github.com/mightyalok00/visionlab-cnn-fastapi)
 

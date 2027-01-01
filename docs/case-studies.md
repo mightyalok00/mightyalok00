@@ -50,6 +50,8 @@ SQLite FTS5 retrieves up to three passages for Qwen3 4B. I added checks for the 
 
 On a separate library diagnostic, the first passage was correct in all 16 answerable cases. Only three of eight unanswerable questions returned no evidence. Matching words cannot establish that a passage supports a claim.
 
+On a separate [SQuAD 2.0 sample](https://github.com/mightyalok00/MiniGPT-Nexus/blob/main/scripts/squad_check.py), the annotated passage ranked first for 287 of 346 answerable questions. The retriever rejected only 6 of 175 unsupported questions. The aggregate scores were unchanged by the new rules.
+
 [Diagnostic questions and labels](https://github.com/mightyalok00/MiniGPT-Nexus/blob/main/scripts/library_diagnostic.py) · [Earlier baseline](retrieval_check.py)
 
 [Source code and setup](https://github.com/mightyalok00/MiniGPT-Nexus) · [Watch the 16-second demo](https://github.com/mightyalok00/MiniGPT-Nexus/blob/main/assets/demo.mp4) · [Portfolio page](https://alok-ai-portfolio.onrender.com/static/cases/minigpt.html) · [One-minute walkthrough](https://github.com/mightyalok00/alok--ai--portfolio/blob/main/app/static/cases/minigpt.mp4)
