@@ -44,13 +44,13 @@ I integrated pretrained Qwen3 4B with document retrieval, OCR and calculator too
 
 ![MiniGPT Nexus chat interface](https://raw.githubusercontent.com/mightyalok00/alok--ai--portfolio/main/app/static/images/result4.png)
 
-The assistant uses SQLite full-text search for indexed documents and passes up to three excerpts to Qwen. It can read a screenshot with OCR and route arithmetic to Python. A synthetic check of the retrieval function found the expected passage first for eight direct questions and missed four paraphrases (Hit@1 and Hit@3 both 8/12). Three of four questions with no answer in the document still returned unrelated passages. This measures passage selection only, not model answer quality.
+SQLite FTS5 retrieves up to three passages for Qwen3 4B. I added checks for the requested attribute when a question asks about ownership, cancellation or location. On 120 templated workshop questions, retrieval kept all 72 first-place matches and rejected all 48 unsupported questions in both passage orders.
 
-**Limitations and next steps**
+**Where it still fails**
 
-Running locally demonstrates feasibility. The small test uses eight fictional facts with controlled spacing. I would next compare retrieval methods on real documents and score citation accuracy separately.
+On a separate library diagnostic, the first passage was correct in all 16 answerable cases. Only three of eight unanswerable questions returned no evidence. Matching words cannot establish that a passage supports a claim.
 
-[Reproducible test](retrieval_check.py) on [MiniGPT revision 642d40d](https://github.com/mightyalok00/MiniGPT-Nexus/blob/642d40d5433293d1cc40177944a0d9f1e7bd42d3/nexus/assistant/library.py). Run `python retrieval_check.py /path/to/MiniGPT-Nexus` with SQLite FTS5. The fixture uses eight isolated fictional facts, eight direct questions, four paraphrases and four unanswered questions.
+[Diagnostic questions and labels](https://github.com/mightyalok00/MiniGPT-Nexus/blob/main/scripts/library_diagnostic.py) · [Earlier baseline](retrieval_check.py)
 
 [Source code and setup](https://github.com/mightyalok00/MiniGPT-Nexus) · [Watch the 16-second demo](https://github.com/mightyalok00/MiniGPT-Nexus/blob/main/assets/demo.mp4) · [Portfolio page](https://alok-ai-portfolio.onrender.com/static/cases/minigpt.html) · [One-minute walkthrough](https://github.com/mightyalok00/alok--ai--portfolio/blob/main/app/static/cases/minigpt.mp4)
 
@@ -72,15 +72,12 @@ A retention team has a limited contact budget. I would compare precision at the 
 
 ## Sentinel AIOps
 
-**How quickly can an engineer narrow down the source of a fault?**
+**Does a change in p90 latency help identify the affected service?**
 
-I evaluated an LSTM-based root cause ranking workflow against known injection targets. The benchmark measures how often the affected component appears on the initial shortlist.
+I compared the LSTM ranking with a shortlist that prioritizes sustained latency shifts. Across 125 RCAEval incidents, first-place matches increased from 83 to 108. Top-three matches rose from 96 to 119. The largest gain came from delay faults, where top-three matches went from 4 to 25 out of 25.
 
-Across 30 injected faults, Sentinel ranked the target first in 66.7% of cases and in the first three in 80%. Mean reciprocal rank was 0.722. These scores measure whether the true target appeared near the top of a ranked list.
+**Limitations**
 
-**Limitations and next steps**
+The replay uses the known injection time. I examined five delay examples while designing the rule. For packet loss, first-place matches fell from 11 to 10 out of 25. The next test should use independently detected incident boundaries.
 
-Thirty controlled cases cannot establish performance across live incidents. I would test new fault types and compare alert volumes over time.
-
-[Source code and setup](https://github.com/mightyalok00/sentinel-aiops) · [Benchmark data](https://github.com/mightyalok00/sentinel-aiops/blob/HEAD/artifacts/rca_benchmark_results.json) · [Portfolio page](https://alok-ai-portfolio.onrender.com/static/cases/sentinel.html)
-
+[Source code and setup](https://github.com/mightyalok00/sentinel-aiops) · [Paired results](https://github.com/mightyalok00/sentinel-aiops/blob/main/reports/replay.json)
